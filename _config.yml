@@ -69,3 +69,11 @@ plugins:
 #   - vendor/cache/
 #   - vendor/gems/
 #   - vendor/ruby/
+
+# Internal project notes; not part of the site (and contain Liquid examples that break the build).
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - CNAME
+  - changelog.md
+  - implementation-notes.md
