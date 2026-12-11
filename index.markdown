@@ -15,9 +15,9 @@ Feel free to browse my website or [view my resume](documents/Alex_Caceres-Wright
 
 ## News
 
-* **October 2, 2026:** Presented a poster at *From Social Media to AI Systems: Rethinking Persuasion Symposium*, hosted at the University at Buffalo
-* **June 15, 2026:** Had an extended abstract accepted at the 2026 Conference on Complex Systems
-* **May 14, 2026:** Presented an invited talk at The Center for Equitable AI & Machine Learning Systems
+{% for item in site.data.news limit: 3 %}
+* **{{ item.date }}:** {{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}
+{%- endfor %}
 
 [See all news →](news)
 

@@ -1,0 +1,22 @@
+# News items, newest first.
+# news.md shows every item; index.markdown shows the first three.
+# Text supports Markdown (e.g. *italics*, [links](url)). Keep values quoted.
+
+- date: "December 10, 2026"
+  text: "I have passed my Oral Qualifying Exam, and have advanced from a PhD Student to a PhD Candidate"
+- date: "October 2, 2026"
+  text: "Presented a poster at *From Social Media to AI Systems: Rethinking Persuasion Symposium*, hosted at the University at Buffalo"
+- date: "June 15, 2026"
+  text: "Had an extended abstract accepted at the 2026 Conference on Complex Systems"
+- date: "May 14, 2026"
+  text: "I presented an invited talk at The Center for Equitable AI & Machine Learning Systems"
+- date: "August 25, 2025"
+  text: "Started my PhD at the University at Buffalo"
+- date: "September 20, 2024"
+  text: "Received the Runner-Up Best Student-Led Paper Award at SBP-BRiMS"
+- date: "September 15, 2024"
+  text: "Accepted a position at Quanturisk Analytics (formerly s-cubed: Strategic Sustainability Solutions)"
+- date: "July 2, 2024"
+  text: "Had a paper accepted to SBP-BRiMs 2024"
+- date: "June 1, 2024"
+  text: "Received my Master's Degree from the University at Buffalo"
