@@ -5,7 +5,7 @@ title: Home
 
 ![Alex Headshot](img/sunset_profile.JPG){:style="display:block; margin-left:auto; margin-right:auto"}
 
-Hello! My name is Alex Caceres-Wright. I am a PhD student in Computer Science and Engineering at the University at Buffalo, under the supervision of Dr. Kenneth Joseph in the Computation and Equity (cUBe) Lab.
+Hello! My name is Alex Caceres-Wright. I am a PhD candidate in Computer Science and Engineering at the University at Buffalo, under the supervision of Dr. Kenneth Joseph in the Computation and Equity (cUBe) Lab.
 
 Previously, I spent 10 months working as a data analyst (intern) at Quanturisk Analytics (formerly s-cubed: Strategic Sustainability Solutions). While there, I was fortunate enough to continue my research as a part of the Computation and Equity (cUBe) lab, where I am currently doing my PhD.
 
